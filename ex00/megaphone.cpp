@@ -6,42 +6,36 @@
 /*   By: kaisuzuk <kaisuzuk@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/11 11:13:21 by kaisuzuk          #+#    #+#             */
-/*   Updated: 2025/12/11 12:52:07 by kaisuzuk         ###   ########.fr       */
+/*   Updated: 2025/12/12 15:20:55 by kaisuzuk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <iostream>
+#include <string>
 
 void no_arg(void)
 {
     std::cout << "* LOUD AND UNBEARABLE FEEDBACK NOISE *" << std::endl;
 }
 
-void print_to_upper(char *str)
+void print_to_upper(const char *str)
 {
     char c;
-    while (*str)
+    for (size_t i = 0; str[i]; i++)
     {
-        c = toupper(*str);
-         std::cout << c;
-         str++;
+        c = std::toupper(str[i]);
+        std::cout << c;
     }
 }
 
 int main(int argc, char *argv[])
 {
-    int i;
-
     if (argc == 1)
     {
        no_arg();
        return (0);
     }
-    i = 1;
-    while (i < argc)
-    {
+   for (int i = 1; i < argc; i++)
         print_to_upper(argv[i]);
-        i++;
-    }
     std::cout << std::endl;
 }
