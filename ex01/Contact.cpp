@@ -1,14 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   contact.cpp                                        :+:      :+:    :+:   */
+/*   Contact.cpp                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: kaisuzuk <kaisuzuk@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/13 15:14:56 by kaisuzuk          #+#    #+#             */
-/*   Updated: 2025/12/13 15:56:33 by kaisuzuk         ###   ########.fr       */
+/*   Updated: 2025/12/15 13:23:59 by kaisuzuk         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "Contact.hpp"
+
+Contact::Contact() {}
 
 bool Contact::isEmpty(const std::string &str) const {
     return str.empty();
@@ -24,7 +28,7 @@ bool Contact::setField(std::string &field, const std::string &str)
 
 bool Contact::setFirstName(const std::string &str)
 {
-    returrn (setField(this->firstName, str));
+    return (setField(this->firstName, str));
 }
 
 bool Contact::setLastName(const std::string &str)
@@ -34,7 +38,7 @@ bool Contact::setLastName(const std::string &str)
 
 bool Contact::setNickName(const std::string &str)
 {
-    returrn (setField(this->nickName, str));
+    return (setField(this->nickName, str));
 }
 
 bool Contact::setPhoneNumber(const std::string &str)
